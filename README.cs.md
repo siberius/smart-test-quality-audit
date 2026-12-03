@@ -2,7 +2,7 @@
 
 # Audit kvality testu před zadáním
 
-![Ilustrace k promptu Audit kvality testu před zadáním](docs/preview.svg)
+![Ilustrace k promptu Audit kvality testu před zadáním](docs/preview.gif)
 
 Prověřuje hotový test, klíč, obtížnost variant a nejasná zadání. Prompt v Markdownu je určený učitelům.
 

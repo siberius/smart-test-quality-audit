@@ -2,7 +2,7 @@
 
 # Pre-release test quality audit
 
-![Cover illustration for Pre-release test quality audit](docs/preview.svg)
+![Cover illustration for Pre-release test quality audit](docs/preview.gif)
 
 Reviews an existing test, its answer key, the demand of parallel forms and ambiguous wording. This Markdown prompt is for teachers.
 
