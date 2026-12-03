@@ -1,5 +1,5 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
-- Prepared the Czech and English prompts and their documentation for review.
+- Added the Czech and English prompts, documentation and WebM preview.
