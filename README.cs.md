@@ -6,6 +6,8 @@
 
 Prověřuje hotový test, klíč, obtížnost variant a nejasná zadání. Prompt v Markdownu je určený učitelům.
 
+[Animace ve WebM](docs/preview.webm)
+
 ## Použití
 
 1. Otevřete [český prompt](cs/audit-kvality-testu.md) a vložte ho do chatu s AI.
@@ -18,7 +20,7 @@ Doklady k jednotlivým zjištěním, návrhy oprav a jejich dopad na bodování.
 
 ## Rozsah a stav
 
-Prompt pomáhá s učitelskou kontrolou. Konečné rozhodnutí i ověření výstupu patří učiteli. Návrh čeká na schválení a doplnění údajů o testování v jednotlivých modelech.
+Prompt pomáhá s učitelskou kontrolou. Konečné rozhodnutí i ověření výstupu patří učiteli. Údaje o testování v jednotlivých modelech čekají na potvrzení autora.
 
 ## Podklady
 
