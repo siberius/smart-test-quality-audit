@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Audit kvality testu</title><desc id="desc">Kontrolní terminál se skenem testového archu a označením závady.</desc>
+<defs>
+ <radialGradient id="sky"><stop stop-color="#252842"/><stop offset="1" stop-color="#080b17"/></radialGradient>
+ <linearGradient id="plate" x2="0" y2="1"><stop stop-color="#242b46"/><stop offset="1" stop-color="#101525"/></linearGradient>
+ <pattern id="crt" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4H5" stroke="#01040b" opacity=".27"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0h1280v720H0z"/>
+<g fill="none" stroke="#74f5d6" opacity=".21"><path d="M-1500 475 L383.2 330"/><path d="M-1365 475 L399.4 330"/><path d="M-1230 475 L415.6 330"/><path d="M-1095 475 L431.8 330"/><path d="M-960 475 L448.0 330"/><path d="M-825 475 L464.20000000000005 330"/><path d="M-690 475 L480.4 330"/><path d="M-555 475 L496.6 330"/><path d="M-420 475 L512.8 330"/><path d="M-285 475 L529.0 330"/><path d="M-150 475 L545.2 330"/><path d="M-15 475 L561.4 330"/><path d="M120 475 L577.6 330"/><path d="M255 475 L593.8 330"/><path d="M390 475 L610.0 330"/><path d="M525 475 L626.2 330"/><path d="M660 475 L642.4 330"/><path d="M795 475 L658.6 330"/><path d="M930 475 L674.8 330"/><path d="M1065 475 L691.0 330"/><path d="M1200 475 L707.2 330"/><path d="M1335 475 L723.4 330"/><path d="M1470 475 L739.6 330"/><path d="M1605 475 L755.8 330"/><path d="M1740 475 L772.0 330"/><path d="M1875 475 L788.2 330"/><path d="M2010 475 L804.4 330"/><path d="M2145 475 L820.6 330"/><path d="M2280 475 L836.8 330"/><path d="M2415 475 L853.0 330"/><path d="M2550 475 L869.2 330"/><path d="M2685 475 L885.4 330"/><path d="M2820 475 L901.5999999999999 330"/><path d="M0 343h1280M0 359h1280M0 383h1280M0 421h1280M0 475h1280"/></g>
+<g fill="none" stroke="#74f5d6" opacity=".38" stroke-width="2"><path d="M0 143h181l51 51h114M0 231h193l32 32h110M1280 160h-172l-70 70h-98M1280 281h-187l-30 30H946"/><path d="M80 545h175l50-53h80m815 53h-175l-50-53h-80"/><circle cx="346" cy="194" r="5"/><circle cx="940" cy="230" r="5"/></g>
+<path d="M359 119h532l53 53v301l-49 49H386l-51-51V145z" fill="#060911" stroke="#4b5574" stroke-width="2"/>
+<path d="M375 137h508l43 43v283l-40 41H393l-40-40V159z" fill="url(#plate)" stroke="#74f5d6" stroke-opacity=".65" stroke-width="2"/>
+<path d="M374 187h527M375 460h524" stroke="#687694" stroke-opacity=".55"/>
+<g fill="#74f5d6"><circle cx="389" cy="161" r="3"/><circle cx="404" cy="161" r="3"/><circle cx="419" cy="161" r="3"/></g>
+<path d="M839 161h47M839 478h47" stroke="#ff808f" stroke-width="2"/>
+
+<g stroke="#75f5d6" fill="none" stroke-width="3">
+<path d="M465 213h235l40 39v183H465z" fill="#121d31"/><path d="M700 213v39h40"/>
+<path d="m496 279 10 10 17-20m-27 53 10 10 17-20m-27 96 10 10 17-20"/>
+<path d="M550 280h120m-120 43h149m-149 85h99" opacity=".65"/>
+<path d="M450 244v-22h25m246 0h25v22m-296 161v24h25m246 0h25v-24" opacity=".6"/></g>
+<path d="M478 350h249v38H478z" fill="#ff808f" opacity=".14"/><path d="M494 359l22 18m0-18-22 18m50-9h142l93-59h59" stroke="#ff808f" stroke-width="3" fill="none"/>
+<path d="m811 253 46 79h-92z" fill="#351e35" stroke="#ff808f" stroke-width="3"/><path d="M811 277v23m0 8v5" stroke="#ff808f" stroke-width="5"/>
+<path fill="url(#crt)" d="M0 0h1280v720H0z"/>
+<path d="M435 585h410" stroke="#74f5d6" opacity=".5"/>
+</svg>
