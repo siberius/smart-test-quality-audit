@@ -6,6 +6,8 @@
 
 Reviews an existing test, its answer key, the demand of parallel forms and ambiguous wording. This Markdown prompt is for teachers.
 
+[WebM preview](docs/preview.webm)
+
 ## Use
 
 1. Open the [English prompt](en/test-quality-audit.md) and paste it into your AI chat.
@@ -18,7 +20,7 @@ Item-level evidence, proposed fixes and their effect on scoring.
 
 ## Scope and status
 
-The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. This draft awaits approval and model-level testing records.
+The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. Model-level testing records are pending.
 
 ## Data
 
